@@ -22,6 +22,7 @@ Each folder is a self-contained, working scraper with sample output you can insp
 | [`demo1_ecommerce`](demo1_ecommerce/) | Product catalog: title, price, rating, stock, category — with pagination + detail-page enrichment | [`books.csv`](demo1_ecommerce/books.csv) · [`books.json`](demo1_ecommerce/books.json) |
 | [`demo2_quotes`](demo2_quotes/) | Full-site pagination + following links to author pages, joining data across pages | [`quotes.csv`](demo2_quotes/quotes.csv) · [`quotes.json`](demo2_quotes/quotes.json) |
 | [`demo3_dynamic_js`](demo3_dynamic_js/) | **Dynamic JavaScript site** via Selenium + headless Chrome — scrapes content `requests` can't see | [`quotes_js.csv`](demo3_dynamic_js/quotes_js.csv) · [`quotes_js.json`](demo3_dynamic_js/quotes_js.json) |
+| [`demo4_analysis`](demo4_analysis/) | **Data analysis** with pandas — turns scraped data into insight (category stats, inventory value) + chart | [`analysis.md`](demo4_analysis/analysis.md) |
 
 > All demos run against **public sandboxes built for scraping practice**
 > (`books.toscrape.com`, `quotes.toscrape.com`) — no terms-of-service or ethical
