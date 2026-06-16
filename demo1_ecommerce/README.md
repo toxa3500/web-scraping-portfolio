@@ -3,6 +3,8 @@
 Extracts a full product catalog with **pagination** and **detail-page enrichment**,
 then exports clean CSV + JSON.
 
+![Sample of extracted product data](preview.png)
+
 ### Fields extracted
 `title` · `category` · `price` · `rating` (1–5) · `in_stock` · `stock_count` · `upc` · `detail_url`
 

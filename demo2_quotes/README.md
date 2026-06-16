@@ -3,6 +3,8 @@
 Crawls **every page** of a site, then **follows each author's link** to a second
 page to enrich the records — joining data across pages into one clean dataset.
 
+![Sample of extracted quote data](preview.png)
+
 ### Fields extracted
 `quote` · `author` · `tags` · `author_born` · `author_birthplace`
 
