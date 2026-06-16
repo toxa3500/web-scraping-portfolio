@@ -104,6 +104,19 @@ def demo2():
         os.path.join(HERE, "demo2_quotes", "preview.png"))
 
 
+def demo3():
+    path = os.path.join(HERE, "demo3_dynamic_js", "quotes_js.csv")
+    rows = list(csv.DictReader(open(path, encoding="utf-8")))[:8]
+    data = [[clip(r["quote"], 56), clip(r["author"], 20)] for r in rows]
+    render_table(
+        "Demo 3 · Dynamic JS site (Selenium + headless Chrome)",
+        "requests saw 0 quotes (JS-rendered) → Selenium rendered & scraped 100",
+        ["Quote", "Author"],
+        data, [720, 240],
+        os.path.join(HERE, "demo3_dynamic_js", "preview.png"))
+
+
 if __name__ == "__main__":
     demo1()
     demo2()
+    demo3()
